@@ -1,7 +1,8 @@
 # Hi, I'm Dogukan 👋
 
-Software developer in Toronto, focused on C#/.NET and backend development.
-I enjoy building practical software that solves real-world problems.
+Software developer based in Toronto with experience in full-stack development, REST APIs, databases, and cloud technologies. I enjoy building practical software that solves real-world problems.
+
+With a background in mechanical engineering and computer programming, I'm interested in combining software and engineering.
 
 ### Find me here
 
